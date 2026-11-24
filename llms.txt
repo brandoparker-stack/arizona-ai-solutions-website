@@ -1,0 +1,35 @@
+# Arizona AI Solutions
+
+> AI receptionist for Arizona home-service businesses — agents answer calls 24/7, qualify callers, and book straight to the client's calendar.
+
+Arizona AI Solutions sells a managed AI receptionist for home-service businesses in Arizona, with an HVAC, plumbing, and electrical focus. Agents answer every call 24/7, qualify the caller, and book jobs straight to the client's calendar. The service is fully managed — the company sets up and tunes the receptionist, and clients get a weekly call summary report. Founder: Brandon Parker. Bilingual: English + Spanish.
+
+## Services
+
+- 24/7 AI receptionist for HVAC, plumbing, and electrical businesses (other home-service trades qualify)
+- Call qualification and booking straight to the client's calendar
+- Urgent calls flagged and booked first
+- Weekly call summary report
+
+## Plans
+
+- Starter: $347/mo
+- Growth: $497/mo
+- Overage: $0.15/min after the included monthly call allowance
+- $297 one-time setup on every plan
+- 7-day pilot: pay $297 for the pilot — walk away and it's all you paid
+
+## Pages
+
+- [Home](https://arizona-ai-solutions.com/): full pitch — how it works, what you get, pricing, FAQ
+- [Pricing calculator](https://arizona-ai-solutions.com/calculator/): live missed-call revenue calculator
+- [Privacy policy](https://arizona-ai-solutions.com/privacy/): how call data is recorded, stored, and protected
+- [Terms of service](https://arizona-ai-solutions.com/terms/)
+- [SMS terms](https://arizona-ai-solutions.com/sms/): messaging terms and privacy
+- [Accessibility statement](https://arizona-ai-solutions.com/accessibility/)
+- [Unsubscribe](https://arizona-ai-solutions.com/unsubscribe/): opt out of email updates
+
+## Contact
+
+- Live receptionist — call anytime: (520) 650-6366 (answers 24/7, English + Spanish)
+- Email: brandon@arizona-ai-solutions.com
