@@ -21,7 +21,7 @@ Arizona AI Solutions sells a managed AI receptionist for home-service businesses
 
 ## Pages
 
-- [Home](https://arizona-ai-solutions.com/): full pitch — how it works, what you get, pricing, FAQ
+- [Home](https://arizona-ai-solutions.com/): full pitch — how it works, what you get, about the founder, pricing, FAQ
 - [Pricing calculator](https://arizona-ai-solutions.com/calculator/): live missed-call revenue calculator
 - [Privacy policy](https://arizona-ai-solutions.com/privacy/): how call data is recorded, stored, and protected
 - [Terms of service](https://arizona-ai-solutions.com/terms/)

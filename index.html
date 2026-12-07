@@ -163,6 +163,19 @@ section[id]{scroll-margin-top:84px}
 .location-pills{margin-top:32px;display:flex;flex-wrap:wrap;gap:8px}
 .pill{border-radius:9999px;border:1px solid var(--border-strong);background:rgba(21,31,54,0.6);padding:4px 12px;font-size:12.5px;color:var(--muted-foreground)}
 
+/* About */
+.about-grid{margin-top:48px;display:grid;gap:40px;align-items:center}
+@media(min-width:1024px){.about-grid{grid-template-columns:300px 1fr;gap:56px}}
+@media(max-width:767px){.about-grid{margin-top:40px}}
+.about-photo{max-width:320px;margin:0 auto;border-radius:12px;border:1px solid var(--hairline);box-shadow:var(--shadow-card);overflow:hidden;background:var(--card)}
+.about-photo img{display:block;width:100%;height:auto}
+.about-text p{font-size:16px;line-height:1.7;color:var(--muted-foreground)}
+.about-text p+p{margin-top:16px}
+.about-link{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:3px;transition:color .15s}
+.about-link:hover{color:var(--foreground)}
+.about-quote{margin-top:28px;border-left:2px solid var(--primary);padding-left:18px;font-size:15px;line-height:1.7;color:var(--foreground);font-style:italic}
+.about-quote cite{display:block;margin-top:10px;font-style:normal;font-size:13px;color:var(--muted-foreground)}
+
 /* Pricing */
 .pricing-tiers{margin:64px auto 0;max-width:1024px;display:grid;gap:24px}
 @media(min-width:768px){.pricing-tiers{grid-template-columns:1fr 1fr}}
@@ -715,6 +728,26 @@ AI receptionist for Arizona home services
 <div class="service-tag"><span class="dash">—</span>Plumbing</div>
 <div class="service-tag"><span class="dash">—</span>Electrical</div>
 <p class="section-subtitle" style="font-size:14px;color:var(--muted-foreground)">Also works for other home-service trades — ask about yours.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+<div class="container">
+<div class="about-grid">
+<figure class="about-photo">
+<img src="assets/brandon-parker.jpg" alt="Brandon Parker, founder of Arizona AI Solutions" width="640" height="800" loading="lazy">
+</figure>
+<div class="about-text">
+<div class="section-label">About</div>
+<h2 class="section-title">Hi, I'm Brandon.</h2>
+<p class="section-subtitle" style="margin-top:20px">I started Arizona AI Solutions so home service businesses don't lose jobs just because the phone rang while they were out on a job.</p>
+<p class="section-subtitle" style="margin-top:12px">I set up and manage every account myself. <a class="about-link" href="tel:+15206506366">Call the demo line</a> or <a class="about-link" href="https://calendly.com/arizona-ai-solutions/15-min-discovery-call">book 15 minutes</a> if you want to hear how it works.</p>
+<!-- Testimonial slot: add after the first pilot agrees to go on record.
+<blockquote class="about-quote">"&hellip;"<cite>&mdash; First name, trade, city</cite></blockquote>
+-->
 </div>
 </div>
 </div>
