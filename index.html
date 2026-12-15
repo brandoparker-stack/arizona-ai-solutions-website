@@ -55,6 +55,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #575ECF;outline-offset:2p
 .nav-inner{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 24px}
 .nav-logo{font-size:15px;font-weight:600;letter-spacing:-0.01em}
 .nav-logo .accent{color:var(--primary)}
+.nav-logo{display:flex;align-items:center;gap:9px;text-decoration:none}
+.nav-mark{height:40px;width:40px;display:block;flex:none}
 .accent{color:var(--primary)}
 .nav-links{display:none;gap:32px;align-items:center}
 .nav-links a{font-size:13.5px;color:var(--muted-foreground);transition:color .15s}
@@ -440,7 +442,7 @@ section[id]{scroll-margin-top:84px}
 <!-- Nav -->
 <header class="nav">
 <div class="nav-inner">
-<a href="#" class="nav-logo">Arizona <span class="accent">AI</span> Solutions</a>
+<a href="#" class="nav-logo"><img class="nav-mark" src="/assets/icons/logo-mark-512.png" alt="" width="40" height="40">Arizona <span class="accent">AI</span> Solutions</a>
 <nav class="nav-links">
 <a href="#how">How it works</a>
 <a href="#benefits">What you get</a>
