@@ -424,7 +424,7 @@ section[id]{scroll-margin-top:84px}
 .wc-tabs,.wc-segwrap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .wc-tabs button,.wc-segwrap button{font:500 14px Inter,system-ui,sans-serif;color:var(--muted-foreground);background:transparent;border:1px solid var(--hairline);cursor:pointer;border-radius:999px;padding:9px 16px}
 .wc-rowline{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
-[aria-pressed=true]{color:#FDBA74!important;border-color:var(--primary)!important;background:rgba(249,115,22,0.14)!important}
+[aria-pressed=true]{color:#FDBA74!important;border-color:var(--primary)!important;background:rgba(249,115,22,0.14)!important;border-left-width:1px!important}
 .wc-segwrap button{border-radius:8px}
 .wc-segwrap button:first-child{border-radius:8px 0 0 8px}
 .wc-segwrap button:last-child{border-radius:0 8px 8px 0;border-left:0}
@@ -624,7 +624,7 @@ AI receptionist for Arizona home services
     sms:{s:["Maria\u2019s phone","No text on Starter. She heard the day, time, address and confirmation number on the call.",-1],
      g:["Maria\u2019s phone, Growth",'<div class="wc-sms">Sunline: you\u2019re confirmed for tonight at 8:00 PM. Confirmation AZ-1216-0008. Reply STOP to opt out.</div>',16]},
     later:{s:["Before the visit","No reminders on Starter.",-1],g:["Before the visit, Growth","The visit is under two hours away, so the confirmation text is all she needs.",-1]},
-    rec:["Your call log",'<div class="wc-row"><span>7:04 PM</span><b>Maria Lopez</b><span>AC not cooling</span><span class="wc-badge u">Urgent</span><span class="wc-badge">Booked</span></div>',18]},
+    rec:["Your call log",'<div class="wc-row"><span>7:04 PM</span><b>Maria Lopez</b><span>AC not cooling</span><span class="wc-badge u">Urgent</span><span class="wc-badge">Booked</span></div>',17]},
    sum:[["Call length","2 min"],["Outcome","Booked"],["Calls you answered","0"]]},
   {tab:"Routine booking",who:"Incoming call, Monday 2:15 PM",
    l:[["A","Thanks for calling Sunline Heating and Cooling. This is Casey, an AI receptionist. This call is recorded and transcribed. How can I help?","2:15:04"],["C","I need a tune-up and a filter change.","2:15:10"],
@@ -645,8 +645,8 @@ AI receptionist for Arizona home services
     rec:["Your call log",'<div class="wc-row"><span>2:15 PM</span><b>Dan Whitfield</b><span>Maintenance visit</span><span class="wc-badge">Booked</span></div>',16]},
    sum:[["Call length","2 min"],["Outcome","Booked"],["Your daytime interrupted","0"]]},
   {tab:"Not your trade",who:"Incoming call, Tuesday 4:40 PM",
-   l:[["A",G,"4:40:03"],["C","My kitchen sink is backing up.","4:40:09"],
-   ["A","I\u2019m sorry, that\u2019s frustrating. I can\u2019t book plumbing, but I\u2019ll take a message so it isn\u2019t lost. What\u2019s the best number to reach you at?","4:40:15"],
+   l:[["A","Thanks for calling Sunline Heating and Cooling. This is Casey, an AI receptionist. This call is recorded and transcribed. How can I help?","4:40:03"],["C","My kitchen sink is backing up.","4:40:09"],
+   ["A","A kitchen sink backing up is outside what we handle \u2014 we stick to heating and cooling. Want me to pass a message to the office so it doesn\u2019t get lost? What\u2019s the best number to reach you at?","4:40:15"],
    ["C","520-555-0173.","4:40:24"],["A","520-555-0173. Is that right?","4:40:28"],["C","Yes.","4:40:31"],
    ["A","And your name?","4:40:34"],["C","Priya.","4:40:37"],
    ["A","Got it, Priya. I\u2019ll make sure they get this. Anything else I can help with?","4:40:42"],["C","No thanks.","4:40:47"],
