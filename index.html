@@ -418,13 +418,16 @@ section[id]{scroll-margin-top:84px}
 .wc-badge{border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;background:rgba(52,211,153,0.12);color:#34D399}
 .wc-badge.m{background:rgba(95,180,255,0.12);color:#5FB4FF}
 .wc-badge.u{background:rgba(249,115,22,0.14);color:var(--primary)}
+.wc-badge.o{background:rgba(245,158,11,0.16);color:#FBBF24}
+.wc-oos{background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:8px 10px;margin-bottom:8px}
+.wc-oos>div{font-size:13px;color:var(--muted-foreground);margin-top:5px}
 .wc-t{font-size:12px;color:var(--muted-foreground);margin:8px 0 3px}
 .wc-t:first-child{margin-top:0}
 .wc-controls{max-width:1040px;margin:20px auto 0;text-align:center}
 .wc-tabs,.wc-segwrap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .wc-tabs button,.wc-segwrap button{font:500 14px Inter,system-ui,sans-serif;color:var(--muted-foreground);background:transparent;border:1px solid var(--hairline);cursor:pointer;border-radius:999px;padding:9px 16px}
 .wc-rowline{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
-[aria-pressed=true]{color:#FDBA74!important;border-color:var(--primary)!important;background:rgba(249,115,22,0.14)!important;border-left-width:1px!important}
+[aria-pressed=true]{color:#FDBA74!important;border-color:var(--primary)!important;background:rgba(249,115,22,0.14)!important;border-left-width:1px!important;border-left-style:solid!important}
 .wc-segwrap button{border-radius:8px}
 .wc-segwrap button:first-child{border-radius:8px 0 0 8px}
 .wc-segwrap button:last-child{border-radius:0 8px 8px 0;border-left:0}
@@ -606,7 +609,7 @@ AI receptionist for Arizona home services
   var nt=s=>'<div class="wc-t">'+s+'</div>';
   var E1=em("[Sunline] URGENT booked: AC not cooling, Maria Lopez, tonight 8:00 PM","Booked tonight 8:00 PM<br>123 Main Street, Tucson, AZ 85755<br>Call: Maria Lopez, 520-555-0100<br>Called Wed 7:04 PM \u00b7 after hours<br>Ref AZ-1216-0008"),
   E2=em("[Sunline] Booked: maintenance visit, Dan Whitfield, Thu 9:00 AM","Booked Thu 9:00 AM<br>92 Palo Verde Dr, Tucson, AZ 85710<br>Call: Dan Whitfield, 520-555-0192<br>Called Mon 2:15 PM<br>Ref AZ-1015-0004"),
-  E3=em("[Sunline] Message: Priya, kitchen sink backing up (plumbing)","Kitchen sink backing up (plumbing)<br>Call: Priya, 520-555-0173<br>Called Tue 4:40 PM");
+  E3=em("[Sunline] Message: Priya, kitchen sink backing up (plumbing)","<div class=\"wc-oos\"><span class=\"wc-badge o\">Out of scope</span><div>Plumbing inquiry \u2014 message only</div></div>Kitchen sink backing up (plumbing)<br>Call: Priya, 520-555-0173<br>Called Tue 4:40 PM");
   var D=[
   {tab:"After-hours emergency",who:"Incoming call, Wednesday 7:04 PM",
    l:[["A","Thanks for calling Sunline Heating and Cooling. Our office is closed right now, but this is Casey, an AI receptionist, and I can help. This call is recorded and transcribed. What\u2019s going on?","7:04:02"],["C","My AC just died and it\u2019s already ninety-eight in here.","7:04:08"],
@@ -655,7 +658,7 @@ AI receptionist for Arizona home services
     cal:["Your calendar","Nothing booked, nothing to clean up.",-1],
     sms:["Priya\u2019s phone","No text sent, because no visit was made.",-1],
     later:["Before the visit","Nothing to remind, because no visit was booked.",-1],
-    rec:["Your call log",'<div class="wc-row"><span>4:40 PM</span><b>Priya</b><span>Kitchen sink, plumbing</span><span class="wc-badge m">Message</span></div>',10]},
+    rec:["Your call log",'<div class="wc-row"><span>4:40 PM</span><b>Priya</b><span>Kitchen sink, plumbing</span><span class="wc-badge o">Out of scope</span><span class="wc-badge m">Message</span></div>',10]},
    sum:[["Call length","1 min"],["Outcome","Message taken"],["Caller lost","0"]]}
   ];
   var PN={s:"Starter: every booking, change and message goes to you by email as it happens. The caller hears their confirmation right on the call.",g:"Growth: email stays the default. Urgent calls can also text your phone, and every customer gets a confirmation text plus reminders 24 hours and 2 hours out."};
