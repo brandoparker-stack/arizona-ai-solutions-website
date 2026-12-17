@@ -382,14 +382,17 @@ section[id]{scroll-margin-top:84px}
 }
 
 /* ===== Watch one call (Oct 2026 — replaces the one-call fanout) ===== */
-.wc-headbox{max-width:720px;margin:0 auto;text-align:center}
-.wc-stage{max-width:1040px;margin:32px auto 0;display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:start}
+.wc-headbox{max-width:720px;margin:0 auto;text-align:center;padding-top:64px}
+.wc-stage{max-width:1040px;margin:28px auto 0;display:grid;grid-template-columns:1.05fr 1fr;gap:18px;align-items:stretch}
 @media(max-width:860px){.wc-stage{grid-template-columns:1fr}}
-.wc-call{background:var(--card);border:1px solid var(--hairline);border-radius:14px;overflow:hidden}
+.wc-call{background:var(--card);border:1px solid var(--hairline);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .wc-bar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--hairline);font-size:14px;color:var(--muted-foreground)}
 .wc-bar b{color:var(--foreground);font-weight:600}
-.wc-clock{font-variant-numeric:tabular-nums;color:var(--primary);font-weight:600}
-.wc-log{height:340px;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth}
+.wc-clock{font-variant-numeric:tabular-nums;color:#A9B7C7;font-weight:600}
+.wc-log{height:480px;flex:none;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(148,163,184,.32) transparent}
+.wc-log::-webkit-scrollbar{width:8px}
+.wc-log::-webkit-scrollbar-thumb{background:rgba(148,163,184,.26);border-radius:99px}
+.wc-log::-webkit-scrollbar-track{background:transparent}
 .wc-sim[data-motion=reduced] .wc-log{scroll-behavior:auto}
 .wc-l{max-width:80%;padding:9px 12px;border-radius:14px;font-size:14.5px;line-height:1.45;animation:wcIn .25s ease}
 .wc-l small{display:block;color:var(--muted-foreground);font-size:12px;margin-bottom:2px}
@@ -399,11 +402,12 @@ section[id]{scroll-margin-top:84px}
 @keyframes wcIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .wc-sim[data-motion=reduced] .wc-l{animation:none}
 .wc-ctl{display:flex;gap:10px;align-items:center;padding:12px 16px;border-top:1px solid var(--hairline)}
-.wc-ctl .btn-primary{border:0;cursor:pointer;font:600 14px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:8px}
+.wc-ctl .btn-primary{background:transparent;border:1px solid var(--hairline);cursor:pointer;font:600 14px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:8px;color:var(--foreground);transition:border-color .2s,background .2s}
+.wc-ctl .btn-primary:hover{border-color:rgba(249,115,22,.45)}
 .wc-ctl span{font-size:13px;color:var(--muted-foreground)}
 .wc-outwrap{display:flex;flex-direction:column;gap:12px}
-.wc-outlabel{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;color:var(--primary);margin:0 0 2px}
-.wc-c{background:var(--card);border:1px solid var(--hairline);border-left:3px solid var(--primary);border-radius:10px;padding:9px 12px;opacity:.38;transition:opacity .4s,border-color .4s}
+.wc-outlabel{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;color:#A9B7C7;margin:2px 0 0}
+.wc-c{background:var(--card);border:1px solid var(--hairline);border-radius:10px;padding:10px 12px;opacity:.55;transition:opacity .4s}
 .wc-c.on{opacity:1}
 .wc-c.q{opacity:.6;font-style:italic}
 .wc-k{font-size:13px;color:var(--muted-foreground);margin-bottom:3px}
@@ -419,13 +423,17 @@ section[id]{scroll-margin-top:84px}
 .wc-badge.m{background:rgba(95,180,255,0.12);color:#5FB4FF}
 .wc-badge.u{background:rgba(249,115,22,0.14);color:var(--primary)}
 .wc-badge.o{background:rgba(245,158,11,0.16);color:#FBBF24}
-.wc-oos{background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:8px 10px;margin-bottom:8px}
-.wc-oos>div{font-size:13px;color:var(--muted-foreground);margin-top:5px}
+.wc-left{display:flex;flex-direction:column;gap:14px;min-width:0}
+.wc-pgroup{display:flex;flex-direction:column;gap:7px;align-items:center}
+.wc-plabel{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#7E8CA0}
+.wc-phoneframe{border:1px solid var(--hairline);border-radius:18px;padding:12px;background:var(--card-elevated);width:86%;margin:10px auto 0;display:flex;flex-direction:column;gap:12px}
+.wc-outwrap{justify-content:space-between}
+.wc-log::before{content:'';position:sticky;top:0;display:block;height:2px;margin-bottom:-2px;background:linear-gradient(var(--card) 30%,transparent);z-index:1}
 .wc-t{font-size:12px;color:var(--muted-foreground);margin:8px 0 3px}
 .wc-t:first-child{margin-top:0}
 .wc-controls{max-width:1040px;margin:20px auto 0;text-align:center}
 .wc-tabs,.wc-segwrap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.wc-tabs button,.wc-segwrap button{font:500 14px Inter,system-ui,sans-serif;color:var(--muted-foreground);background:transparent;border:1px solid var(--hairline);cursor:pointer;border-radius:999px;padding:9px 16px}
+.wc-tabs button,.wc-segwrap button{font:500 14px Inter,system-ui,sans-serif;color:var(--muted-foreground);background:transparent;border:1px solid var(--hairline);cursor:pointer;border-radius:999px;padding:9px 16px;transition:border-color .2s,color .2s,background .2s}
 .wc-rowline{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
 [aria-pressed=true]{color:#FDBA74!important;border-color:var(--primary)!important;background:rgba(249,115,22,0.14)!important;border-left-width:1px!important;border-left-style:solid!important}
 .wc-segwrap button{border-radius:8px}
@@ -433,12 +441,14 @@ section[id]{scroll-margin-top:84px}
 .wc-segwrap button:last-child{border-radius:0 8px 8px 0;border-left:0}
 .wc-segwrap button:focus-visible,.wc-tabs button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .wc-pn{color:var(--muted-foreground);font-size:14px;margin:14px auto 0;max-width:70ch;min-height:22px}
-.wc-sum{margin:20px auto 0;max-width:1040px;display:flex;gap:28px;flex-wrap:wrap;justify-content:center;opacity:0;transition:opacity .5s}
+.wc-sum{margin:0;display:flex;align-items:stretch;justify-content:space-around;background:var(--card);border:1px solid var(--hairline);border-radius:12px;padding:14px 10px;opacity:0;transition:opacity .5s}
 .wc-sum.on{opacity:1}
-.wc-sum div{font-size:14px;color:var(--muted-foreground);text-align:center}
-.wc-sum strong{display:block;font:400 28px/1.1 "Instrument Serif",Georgia,serif;color:var(--foreground)}
+.wc-sum div{flex:1;font-size:14px;color:#A9B7C7;text-align:center;position:relative}
+.wc-sum div+div::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;background:var(--hairline)}
+.wc-sum strong{display:block;font:400 30px/1.1 "Instrument Serif",Georgia,serif;color:var(--foreground);margin-bottom:2px}
+.wc-sum div:last-child strong{color:var(--primary);font-size:40px}
 .wc-sim[data-motion=reduced] .wc-c,.wc-sim[data-motion=reduced] .wc-sum{transition:none}
-.wc-note{margin-top:26px;text-align:center;font-size:13px;color:var(--muted-foreground)}
+.wc-note{margin-top:22px;text-align:center;font-size:13.5px;color:#93A3B8}
 </style>
 </head>
 <body>
@@ -573,27 +583,30 @@ AI receptionist for Arizona home services
 <div class="wc-sim" id="wcSim">
 <div class="wc-controls">
   <div class="wc-rowline">
-    <div class="wc-tabs" id="wcTabs" role="group" aria-label="Choose a call"></div>
-    <div class="wc-segwrap" id="wcPlans" role="group" aria-label="Choose a plan"></div>
+    <div class="wc-pgroup"><span class="wc-plabel">Scenario</span><div class="wc-tabs" id="wcTabs" role="group" aria-label="Choose a call"></div></div>
+    <div class="wc-pgroup"><span class="wc-plabel">Plan</span><div class="wc-segwrap" id="wcPlans" role="group" aria-label="Choose a plan"></div></div>
+  </div>
   </div>
   <p class="wc-pn" id="wcPn"></p>
 </div>
 <div class="wc-stage">
+ <div class="wc-left">
   <section class="wc-call" aria-label="Call transcript">
     <div class="wc-bar"><span class="wc-who" id="wcWho"></span><span class="wc-clock" id="wcClock">0:00</span></div>
     <div class="wc-log" id="wcLog" aria-live="polite"></div>
     <div class="wc-ctl"><button id="wcPlay" class="btn-primary">Play the call</button><span>Sunline Heating and Cooling — a made-up shop</span></div>
   </section>
-  <section class="wc-outwrap" aria-label="What the owner sees">
+  <div class="wc-sum" id="wcSum"></div></div>
+<section class="wc-outwrap" aria-label="What the owner sees">
     <div class="wc-outlabel">What lands on your side</div>
     <div class="wc-c" id="wcPhone"></div>
     <div class="wc-c" id="wcCal"></div>
-    <div class="wc-c" id="wcSms"></div>
     <div class="wc-c" id="wcRec"></div>
-    <div class="wc-c" id="wcLater"></div>
+    <div class="wc-outlabel" style="margin-top:8px">What the customer sees</div>
+    <div class="wc-phoneframe"><div class="wc-c" id="wcSms"></div>
+    <div class="wc-c" id="wcLater"></div></div>
   </section>
 </div>
-<div class="wc-sum" id="wcSum"></div>
 <p class="wc-note">Example call with a fictional shop and callers. Open times depend on each shop's calendar. Features vary by plan.</p>
 </div>
 </div>
@@ -609,7 +622,7 @@ AI receptionist for Arizona home services
   var nt=s=>'<div class="wc-t">'+s+'</div>';
   var E1=em("[Sunline] URGENT booked: AC not cooling, Maria Lopez, tonight 8:00 PM","Booked tonight 8:00 PM<br>123 Main Street, Tucson, AZ 85755<br>Call: Maria Lopez, 520-555-0100<br>Called Wed 7:04 PM \u00b7 after hours<br>Ref AZ-1216-0008"),
   E2=em("[Sunline] Booked: maintenance visit, Dan Whitfield, Thu 9:00 AM","Booked Thu 9:00 AM<br>92 Palo Verde Dr, Tucson, AZ 85710<br>Call: Dan Whitfield, 520-555-0192<br>Called Mon 2:15 PM<br>Ref AZ-1015-0004"),
-  E3=em("[Sunline] Message: Priya, kitchen sink backing up (plumbing)","<div class=\"wc-oos\"><span class=\"wc-badge o\">Out of scope</span><div>Plumbing inquiry \u2014 message only</div></div>Kitchen sink backing up (plumbing)<br>Call: Priya, 520-555-0173<br>Called Tue 4:40 PM");
+  E3=em("[Sunline] Message: Priya, kitchen sink backing up (plumbing)","Kitchen sink backing up (plumbing) <span class=\"wc-badge o\">Out of scope</span><br>Call: Priya, 520-555-0173<br>Called Tue 4:40 PM");
   var D=[
   {tab:"After-hours emergency",who:"Incoming call, Wednesday 7:04 PM",
    l:[["A","Thanks for calling Sunline Heating and Cooling. Our office is closed right now, but this is Casey, an AI receptionist, and I can help. This call is recorded and transcribed. What\u2019s going on?","7:04:02"],["C","My AC just died and it\u2019s already ninety-eight in here.","7:04:08"],
@@ -636,16 +649,16 @@ AI receptionist for Arizona home services
    ["A","I have 520-555-0192. Is that right?","2:15:37"],["C","yes that\u2019s it","2:15:41"],
    ["A","And what\u2019s the address we\u2019re coming out to?","2:15:46"],["C","92 Palo Verde Dr, Tucson, AZ 85710","2:15:52"],
    ["A","I have 92 Palo Verde Dr, Tucson, AZ 85710. Is that right?","2:15:57"],["C","yes","2:16:01"],
-   ["A","One moment. I have Thursday at 9 a.m. or 1 p.m. Which works?","2:16:12"],["C","Thursday at 9.","2:16:19"],
+   ["A","One moment.","2:16:08"],["A","I have Thursday at 9 a.m. or 1 p.m. Which works?","2:16:12"],["C","Thursday at 9.","2:16:19"],
    ["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Anything else I can help with?","2:16:25"],
    ["C","Nope.","2:16:30"],["A",END,"2:16:36"]],
-   gins:{at:14,drop:1,rows:[["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Would you like me to text you the booking confirmation?","2:16:25"],["C","Yes, please.","2:16:27"],["A","Okay. Anything else I can help with?","2:16:29"]]},
-   c:{phone:{s:["Your email, 2:16 PM",E2,14],g:["Your email, 2:16 PM",E2+nt("No text for you: a visit three days out doesn\u2019t need one."),14]},
-    cal:["Your calendar",'<div class="wc-slot">Thu 9:00 AM, Dan Whitfield, tune-up and filter</div>',14],
+   gins:{at:15,drop:1,rows:[["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Would you like me to text you the booking confirmation?","2:16:25"],["C","Yes, please.","2:16:27"],["A","Okay. Anything else I can help with?","2:16:29"]]},
+   c:{phone:{s:["Your email, 2:16 PM",E2,15],g:["Your email, 2:16 PM",E2+nt("No text for you: a visit three days out doesn\u2019t need one."),14]},
+    cal:["Your calendar",'<div class="wc-slot">Thu 9:00 AM, Dan Whitfield, tune-up and filter</div>',15],
     sms:{s:["Dan\u2019s phone","No text on Starter. He heard the day, time, address and confirmation number on the call.",-1],
-     g:["Dan\u2019s phone, Growth",'<div class="wc-sms">Sunline: you\u2019re confirmed for Thursday at 9:00 AM. Confirmation AZ-1015-0004. Reply STOP to opt out.</div>',15]},
-    later:{s:["Before the visit","No reminders on Starter.",-1],g:["Dan\u2019s phone, later",'<div class="wc-t">Wednesday 9:00 AM \u2014 24 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is tomorrow at 9:00 AM. Need to change it? Call the shop.</div><div class="wc-t">Thursday 7:00 AM \u2014 2 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is today at 9:00 AM.</div>',18]},
-    rec:["Your call log",'<div class="wc-row"><span>2:15 PM</span><b>Dan Whitfield</b><span>Maintenance visit</span><span class="wc-badge">Booked</span></div>',16]},
+     g:["Dan\u2019s phone, Growth",'<div class="wc-sms">Sunline: you\u2019re confirmed for Thursday at 9:00 AM. Confirmation AZ-1015-0004. Reply STOP to opt out.</div>',16]},
+    later:{s:["Before the visit","No reminders on Starter.",-1],g:["Dan\u2019s phone, later",'<div class="wc-t">Wednesday 9:00 AM \u2014 24 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is tomorrow at 9:00 AM. Need to change it? Call the shop.</div><div class="wc-t">Thursday 7:00 AM \u2014 2 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is today at 9:00 AM.</div>',19]},
+    rec:["Your call log",'<div class="wc-row"><span>2:15 PM</span><b>Dan Whitfield</b><span>Maintenance visit</span><span class="wc-badge">Booked</span></div>',17]},
    sum:[["Call length","2 min"],["Outcome","Booked"],["Your daytime interrupted","0"]]},
   {tab:"Not your trade",who:"Incoming call, Tuesday 4:40 PM",
    l:[["A","Thanks for calling Sunline Heating and Cooling. This is Casey, an AI receptionist. This call is recorded and transcribed. How can I help?","4:40:03"],["C","My kitchen sink is backing up.","4:40:09"],
@@ -662,7 +675,7 @@ AI receptionist for Arizona home services
    sum:[["Call length","1 min"],["Outcome","Message taken"],["Caller lost","0"]]}
   ];
   var PN={s:"Starter: every booking, change and message goes to you by email as it happens. The caller hears their confirmation right on the call.",g:"Growth: email stays the default. Urgent calls can also text your phone, and every customer gets a confirmation text plus reminders 24 hours and 2 hours out."};
-  var $=id=>document.getElementById(id),keys=["phone","cal","sms","rec","later"],cur=0,i=0,tm,seen=false,pl="s";
+  var $=id=>document.getElementById(id),keys=["phone","cal","sms","rec","later"],cur=0,i=0,tm,seen=false,pl="g";
   var $c=k=>document.getElementById("wc"+k.charAt(0).toUpperCase()+k.slice(1));
   var cd=k=>{var c=D[cur].c[k];return Array.isArray(c)?c:c[pl]};
   function reset(){clearTimeout(tm);i=0;$("wcLog").innerHTML="";$("wcClock").textContent="0:00";$("wcSum").className="wc-sum";$("wcSum").innerHTML="";
@@ -683,7 +696,7 @@ AI receptionist for Arizona home services
   [["s","Starter"],["g","Growth"]].forEach(x=>{var b=document.createElement("button");b.textContent=x[1];b.dataset.p=x[0];b.onclick=()=>setPlan(x[0]);$("wcPlans").appendChild(b)});
   $("wcPlay").onclick=play;
   new IntersectionObserver(e=>{if(e[0].isIntersecting&&!seen){seen=true;tabsMark();$("wcWho").innerHTML="<b>"+D[0].who+"</b>";play()}},{threshold:.35}).observe($("wcLog"));
-  tabsMark();$("wcWho").innerHTML="<b>"+D[0].who+"</b>";reset();$("wcPn").textContent=PN.s;$("wcPlans").firstElementChild.setAttribute("aria-pressed","true");
+  tabsMark();$("wcWho").innerHTML="<b>"+D[0].who+"</b>";reset();$("wcPn").textContent=PN[pl];[...$("wcPlans").children].forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.p===pl)));
 })();
 </script>
 </section>
