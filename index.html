@@ -600,7 +600,7 @@ AI receptionist for Arizona home services
   var REDUCED = new URLSearchParams(location.search).get('motion') === 'reduced';
   var sim = document.getElementById('wcSim');
   sim.setAttribute('data-motion', REDUCED ? 'reduced' : 'full');
-  var G="Hi, thanks for calling Sunline Heating and Cooling. This is Casey. How can I help?",END="Okay, thanks for calling Sunline Heating and Cooling. Have a good day!";
+  var G="Hi, thanks for calling Sunline Heating and Cooling. This is Casey. How can I help?",END="Okay, thanks for calling Sunline Heating and Cooling.";
   var em=(s,b)=>'<div class="wc-t">Email</div><div class="wc-mail"><b>'+s+'</b><br>'+b+'</div>';
   var tx=s=>'<div class="wc-t">Text to your phone</div><div class="wc-sms">'+s+'</div>';
   var nt=s=>'<div class="wc-t">'+s+'</div>';
@@ -627,20 +627,23 @@ AI receptionist for Arizona home services
     rec:["Your call log",'<div class="wc-row"><span>7:04 PM</span><b>Maria Lopez</b><span>AC not cooling</span><span class="wc-badge u">Urgent</span><span class="wc-badge">Booked</span></div>',18]},
    sum:[["Call length","2 min"],["Outcome","Booked"],["Calls you answered","0"]]},
   {tab:"Routine booking",who:"Incoming call, Monday 2:15 PM",
-   l:[["A",G,"2:15:04"],["C","I need a tune-up and a filter change.","2:15:10"],
-   ["A","Got it, a tune-up with a filter change. Can I get a name for the visit?","2:15:16"],
-   ["C","Dan Whitfield.","2:15:21"],["N","Number and address read back and confirmed","2:16:02"],
+   l:[["A","Thanks for calling Sunline Heating and Cooling. This is Casey, an AI receptionist. This call is recorded and transcribed. How can I help?","2:15:04"],["C","I need a tune-up and a filter change.","2:15:10"],
+   ["A","We can take care of that maintenance visit for you. Who should I put the visit under?","2:15:16"],["C","Dan Whitfield.","2:15:21"],
+   ["A","Thanks, Dan. What\u2019s the best number to reach you at?","2:15:26"],["C","5205550192","2:15:32"],
+   ["A","I have 520-555-0192. Is that right?","2:15:37"],["C","yes that\u2019s it","2:15:41"],
+   ["A","And what\u2019s the address we\u2019re coming out to?","2:15:46"],["C","92 Palo Verde Dr, Tucson, AZ 85710","2:15:52"],
+   ["A","I have 92 Palo Verde Dr, Tucson, AZ 85710. Is that right?","2:15:57"],["C","yes","2:16:01"],
    ["A","One moment. I have Thursday at 9 a.m. or 1 p.m. Which works?","2:16:12"],["C","Thursday at 9.","2:16:19"],
-   ["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Anything else I can help with?","2:16:25"],["C","Nope.","2:16:30"],
-   ["A",END,"2:16:36"]],
-   gins:{at:7,drop:1,rows:[["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Would you like me to text you the booking confirmation? We can also send reminders the day before and a couple hours out.","2:16:25"],["C","Yes, please.","2:16:27"],["A","Okay. Anything else I can help with?","2:16:29"]]},
-   c:{phone:{s:["Your email, 2:16 PM",E2,7],g:["Your email, 2:16 PM",E2+nt("No text for you: a visit three days out doesn\u2019t need one."),7]},
-    cal:["Your calendar",'<div class="wc-slot">Thu 9:00 AM, Dan Whitfield, tune-up and filter</div>',7],
-    sms:{s:["Dan\u2019s phone","No text on Starter. He heard the day, time and confirmation number on the call.",-1],
-     g:["Dan\u2019s phone, Growth",'<div class="wc-sms">Sunline: you\u2019re confirmed for Thursday at 9:00 AM. Confirmation AZ-1015-0004. Reply STOP to opt out.</div>',9]},
-    later:{s:["Before the visit","No reminders on Starter.",-1],g:["Dan\u2019s phone, later",'<div class="wc-t">Wednesday 9:00 AM — 24 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is tomorrow at 9:00 AM. Need to change it? Call the shop.</div><div class="wc-t">Thursday 7:00 AM — 2 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is today at 9:00 AM.</div>',11]},
-    rec:["Your call log",'<div class="wc-row"><span>2:15 PM</span><b>Dan Whitfield</b><span>Maintenance visit</span><span class="wc-badge">Booked</span></div>',9]},
-   sum:[["Call length","1 min"],["Outcome","Booked"],["Your daytime interrupted","0"]]},
+   ["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Anything else I can help with?","2:16:25"],
+   ["C","Nope.","2:16:30"],["A",END,"2:16:36"]],
+   gins:{at:14,drop:1,rows:[["A","You\u2019re all set for the maintenance visit, Thursday at 9:00 AM. Your confirmation number is AZ-1015-0004. Would you like me to text you the booking confirmation?","2:16:25"],["C","Yes, please.","2:16:27"],["A","Okay. Anything else I can help with?","2:16:29"]]},
+   c:{phone:{s:["Your email, 2:16 PM",E2,14],g:["Your email, 2:16 PM",E2+nt("No text for you: a visit three days out doesn\u2019t need one."),14]},
+    cal:["Your calendar",'<div class="wc-slot">Thu 9:00 AM, Dan Whitfield, tune-up and filter</div>',14],
+    sms:{s:["Dan\u2019s phone","No text on Starter. He heard the day, time, address and confirmation number on the call.",-1],
+     g:["Dan\u2019s phone, Growth",'<div class="wc-sms">Sunline: you\u2019re confirmed for Thursday at 9:00 AM. Confirmation AZ-1015-0004. Reply STOP to opt out.</div>',15]},
+    later:{s:["Before the visit","No reminders on Starter.",-1],g:["Dan\u2019s phone, later",'<div class="wc-t">Wednesday 9:00 AM \u2014 24 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is tomorrow at 9:00 AM. Need to change it? Call the shop.</div><div class="wc-t">Thursday 7:00 AM \u2014 2 hours before</div><div class="wc-sms">Sunline: reminder, your maintenance visit is today at 9:00 AM.</div>',18]},
+    rec:["Your call log",'<div class="wc-row"><span>2:15 PM</span><b>Dan Whitfield</b><span>Maintenance visit</span><span class="wc-badge">Booked</span></div>',16]},
+   sum:[["Call length","2 min"],["Outcome","Booked"],["Your daytime interrupted","0"]]},
   {tab:"Not your trade",who:"Incoming call, Tuesday 4:40 PM",
    l:[["A",G,"4:40:03"],["C","My kitchen sink is backing up.","4:40:09"],
    ["A","I\u2019m sorry, that\u2019s frustrating. I can\u2019t book plumbing, but I\u2019ll take a message so it isn\u2019t lost. What\u2019s the best number to reach you at?","4:40:15"],
