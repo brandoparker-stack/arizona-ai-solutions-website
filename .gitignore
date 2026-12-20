@@ -1,0 +1,7 @@
+# scratch snapshots from copy-rounds — never ship
+*.bak-*
+# junk dirs created by tools with tilde paths run from repo cwd (unexpanded ~)
+~
+~/**
+.hermes/
+.vscode/

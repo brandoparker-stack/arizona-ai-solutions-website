@@ -51,6 +51,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #575E
 
 .nav-logo{display:flex;align-items:center;gap:9px;text-decoration:none}
 .nav-mark{height:40px;width:40px;display:block;flex:none}
+.logo-stack{display:flex;flex-direction:column;justify-content:center;line-height:1.12}
 .accent{color:var(--primary)}
 .nav-links{display:none;gap:32px;align-items:center}
 .nav-links a{font-size:13.5px;color:var(--muted-foreground);transition:color .15s}
@@ -174,7 +175,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 
 <header class="nav">
 <div class="nav-inner">
-<a href="/" class="nav-logo"><img class="nav-mark" src="/assets/icons/logo-mark-512.png?v=20251215r1" alt="" width="40" height="40">Arizona <span class="accent">AI</span> Solutions</a>
+<a href="/" class="nav-logo"><img class="nav-mark" src="/assets/icons/logo-mark-512.png?v=20251215r1" alt="" width="40" height="40"><span class="logo-stack"><span>Arizona</span><span><span class="accent">AI</span> Solutions</span></span></a>
 <nav class="nav-links">
 <a href="/index.html#how">How it works</a>
 <a href="/index.html#benefits">What you get</a>
