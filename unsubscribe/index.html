@@ -140,25 +140,9 @@ input[type="email"]::placeholder{color:var(--muted-foreground)}
 <div class="container">
     <div class="content">
         <div class="inner">
-            <!-- Confirm state -->
-            <div id="confirmState" class="hidden">
-                <h1>You've been unsubscribed.</h1>
-                <p>You will no longer receive emails from Arizona AI Solutions.</p>
-                <p class="resubscribe">If you unsubscribed by mistake, you can re-subscribe by replying to any of our previous emails with "UNSTOP".</p>
-            </div>
-
-            <!-- Form state -->
-            <div id="formState">
-                <h1>Unsubscribe</h1>
-                <p>Enter your email address to stop receiving emails from Arizona AI Solutions.</p>
-                <form id="unsubForm" class="form-row" onsubmit="return handleSubmit(event)">
-                    <input type="email" id="unsub-email" name="email" placeholder="name@company.com" required autocomplete="email">
-                    <button type="submit" class="btn">Unsubscribe</button>
-                </form>
-                <div class="message success" id="successMsg">✓ You've been unsubscribed.</div>
-                <div class="message error" id="errorMsg">Something went wrong. Please email unsubscribe@arizona-ai-solutions.com directly.</div>
-                <p class="resubscribe">If you unsubscribed by mistake, you can re-subscribe by replying to any of our previous emails with "UNSTOP".</p>
-            </div>
+            <h1>Unsubscribe from outreach emails</h1>
+            <p>Reply <strong>STOP</strong> to the email you received from Arizona AI Solutions to opt out of future outreach.</p>
+            <p>If you no longer have that email, send <strong>STOP</strong> to <a href="mailto:unsubscribe@arizona-ai-solutions.com?subject=STOP">unsubscribe@arizona-ai-solutions.com</a> from the address you want removed.</p>
         </div>
     </div>
 </div>
@@ -192,9 +176,7 @@ input[type="email"]::placeholder{color:var(--muted-foreground)}
 <div class="footer-legal">
 <a href="/privacy">Privacy Policy</a>
 <a href="/terms">Terms &amp; Conditions</a>
-<a href="/sms">SMS Terms &amp; Opt-In</a>
 <a href="/accessibility">Accessibility</a>
-<a href="/unsubscribe">Unsubscribe</a>
 </div>
 <div>© 2026 Arizona AI Solutions LLC</div>
 </div>
@@ -205,9 +187,6 @@ const toggle=document.querySelector('.nav-toggle'),navLinks=document.querySelect
 toggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');toggle.setAttribute('aria-expanded',open)});
 navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));
 
-(function(){if(window.location.search.includes('unsubscribe=1')||document.referrer.includes('mail.google.com')){document.getElementById('formState').classList.add('hidden');document.getElementById('confirmState').classList.remove('hidden');fetch('https://formspree.io/f/xdajjaew',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({action:'one-click-unsubscribe',source:'List-Unsubscribe header',timestamp:new Date().toISOString()})})}})();
-
-async function handleSubmit(e){e.preventDefault();var email=document.getElementById('unsub-email').value;var successEl=document.getElementById('successMsg');var errorEl=document.getElementById('errorMsg');successEl.style.display='none';errorEl.style.display='none';try{var response=await fetch('https://formspree.io/f/xdajjaew',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,action:'unsubscribe',source:'List-Unsubscribe page'})});if(response.ok){document.getElementById('formState').classList.add('hidden');document.getElementById('confirmState').classList.remove('hidden')}else{errorEl.style.display='block'}}catch(err){errorEl.style.display='block'}return false}
 </script>
 </body>
 </html>
