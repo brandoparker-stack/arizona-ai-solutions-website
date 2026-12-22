@@ -154,7 +154,7 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
 <div class="back-link"><a href="/">← Back to Arizona AI Solutions</a></div>
 <main id="main-content">
     <h1>Privacy Policy</h1>
-    <p><strong>Last Updated:</strong> May 21, 2026<br>
+    <p><strong>Last Updated:</strong> December 21, 2026<br>
     <strong>Business:</strong> Arizona AI Solutions<br>
     <strong>Contact:</strong> brandon@arizona-ai-solutions.com</p>
 
@@ -165,17 +165,17 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
         <li><strong>Caller name</strong> — provided verbally during the call for appointment booking and personalization</li>
         <li><strong>Email address</strong> — collected through the scheduling integration (Calendly) when a customer books an appointment, used for appointment confirmations and reminders</li>
         <li><strong>Service details</strong> — type of service requested, preferred appointment time, and the business name the customer called</li>
-        <li><strong>Call metadata</strong> — call duration, time of call, call outcome (booked, missed, emergency), and call transcript (a text-based summary of the conversation, not an audio recording)</li>
+        <li><strong>Call information</strong> — audio recordings, transcripts, call times, duration and outcomes, such as a booking or a message.</li>
     </ul>
-    <p>We do not collect payment information, social security numbers, or financial data through our phone or SMS systems. We do not record or store call audio — only text-based transcripts are retained.</p>
+    <p>Our AI receptionist calls, including demo calls, are recorded and transcribed by our voice provider. The greeting includes a recording notice. If you prefer not to use a recorded line, contact the business by another method. For our demo, email brandon@arizona-ai-solutions.com instead. Please do not share payment details, Social Security numbers or other sensitive information by phone or text.</p>
 
     <h2>How We Use Information</h2>
-    <p>Collected information is used solely to:</p>
+    <p>We use this information to deliver, review and improve the receptionist service, including to:</p>
     <ul class="content-list">
         <li>Answer inbound phone calls on behalf of the business using an AI voice agent</li>
         <li>Send booking confirmations, appointment reminders, and reschedule links via SMS</li>
         <li>Send post-appointment follow-up messages via SMS (service completion confirmations only)</li>
-        <li>Notify the business owner of emergency calls</li>
+        <li>Flag urgent service requests for the business. We do not dispatch technicians or contact emergency services. In immediate danger, call 911 directly.</li>
         <li>Log call activity for the business via the Arizona AI Call Dashboard</li>
     </ul>
     <p>We do not use collected information for marketing, advertising, or any purpose unrelated to the customer's inbound call and service request.</p>
@@ -183,7 +183,7 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
     <h2>SMS Messaging Practices</h2>
 
     <h3>How SMS Consent Is Obtained</h3>
-    <p>All SMS messages sent through Arizona AI Solutions are triggered <strong>only by the customer's inbound phone call</strong>. We never send cold outreach, promotional, or marketing texts.</p>
+    <p>Customer texts require Growth activation, carrier approval and recipient consent. They are not part of the pilot. All SMS messages sent through Arizona AI Solutions are triggered <strong>only by the customer's inbound phone call</strong>. We never send cold outreach, promotional, or marketing texts.</p>
     <p>During an inbound call, the AI agent asks the customer a clear consent question such as:</p>
     <p><em>"Would you like me to send your booking confirmation via text message?"</em></p>
     <p>The customer must verbally confirm (e.g., "Yes" or "Sure") before any SMS is sent. If the customer declines, no text message is sent and the confirmation is provided verbally on the call or via email if the customer provides an email address.</p>
@@ -196,7 +196,6 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
         <li><strong>Appointment reminders</strong> — sent approximately 24 hours before a scheduled appointment</li>
         <li><strong>Reschedule links</strong> — sent when a customer requests to change an appointment time</li>
         <li><strong>Post-appointment follow-ups</strong> — sent approximately 1 hour after a completed appointment, confirming service completion</li>
-        <li><strong>Emergency notifications</strong> — sent to the caller confirming that their emergency request has been received and a technician is being dispatched</li>
     </ul>
     <p>We do <strong>not</strong> send: promotional offers, marketing campaigns, seasonal discounts, newsletters, or any messages unrelated to the customer's specific service interaction.</p>
 
@@ -220,9 +219,8 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
 
     <h2>Data Storage and Security</h2>
     <ul class="content-list">
-        <li>Each client business runs on <strong>dedicated infrastructure we control</strong> — client data is logically and physically separated, never shared with other clients</li>
-        <li>Customer data is stored on the client's dedicated instance and is <strong>never shared with other clients</strong></li>
-        <li>Data is <strong>not used</strong> by Arizona AI Solutions to train models — we do not use your call data, transcripts, or customer information to train our own or third-party models</li>
+        <li>We keep each business’s service records separate from other clients’ records. Service providers also process data as described below.</li>
+        <li>Arizona AI Solutions does not use caller information to train its own AI models.</li>
         <li>Data is <strong>not sold, rented, or shared</strong> with third parties for marketing, advertising, or any purpose beyond service delivery</li>
         <li>Access to call logs and the Arizona AI Call Dashboard is restricted to the business owner and authorized Arizona AI Solutions administrators</li>
         <li>All data transmissions between our services and mobile carriers are encrypted using industry-standard TLS</li>
@@ -230,18 +228,18 @@ hr{border:none;border-top:1px solid var(--hairline);margin:32px 0}
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>To deliver our phone and SMS functionality, we share limited data with the following service providers. Each provider is contractually obligated to process data only as necessary for the services they provide, and each operates under their own privacy policy:</p>
+    <p>We use service providers to handle calls, messaging and scheduling. These include:</p>
     <ul class="content-list">
         <li><strong>Twilio Inc.</strong> — Receives: customer phone numbers, SMS message content (confirmations, reminders, follow-ups), message delivery status, and call routing metadata. Purpose: call routing, SMS message delivery, and phone number provisioning. Twilio processes this data as a communications carrier under their Acceptable Use Policy and A2P 10DLC guidelines. <a class="body-link" href="https://www.twilio.com/legal/privacy" target="_blank">Twilio Privacy Policy</a></li>
         <li><strong>Calendly</strong> — Receives: customer name, phone number, email (if provided), and appointment details. Purpose: appointment scheduling, availability checking, and booking confirmation generation. <a class="body-link" href="https://calendly.com/policies/privacy" target="_blank">Calendly Privacy Policy</a></li>
-        <li><strong>xAI (Grok)</strong> — Receives: real-time voice audio stream during the call for AI processing. Purpose: powering the AI voice agent that answers calls and interacts with customers. xAI does not retain call audio after processing. <a class="body-link" href="https://x.ai/legal/privacy" target="_blank">xAI Privacy Policy</a></li>
+        <li><strong>xAI (Grok)</strong> — Processes calls and stores recordings and transcripts for review and troubleshooting. Its console lists a 30-day conversation history. This is separate from our business records and backups. <a class="body-link" href="https://x.ai/legal/privacy" target="_blank">xAI Privacy Policy</a></li>
     </ul>
     <p>Each provider operates under their own privacy policy and data processing agreements. We do not share customer data with any other third parties, data brokers, or advertising networks.</p>
 
     <h2>Data Retention</h2>
     <ul class="content-list">
         <li><strong>Active accounts:</strong> Call logs, SMS records, and booking data are retained for the duration of the client's active service agreement</li>
-        <li><strong>Upon account termination:</strong> Client data (call logs, SMS records, booking data, customer information) is deleted from the client's dedicated instance within <strong>30 calendar days</strong></li>
+        <li><strong>Upon account termination:</strong> Client data (call logs, SMS records, booking data, customer information) is deleted from our active systems within <strong>30 calendar days</strong></li>
         <li><strong>Backup retention:</strong> Encrypted backups containing client data are purged within <strong>90 calendar days</strong> of termination</li>
         <li><strong>SMS delivery records:</strong> Message delivery receipts and opt-out logs are retained for <strong>12 months</strong> for regulatory compliance (A2P 10DLC carrier requirements), then automatically deleted</li>
         <li><strong>Data export:</strong> Before deletion, the business owner may request a complete export of all data in their account by contacting brandon@arizona-ai-solutions.com</li>
